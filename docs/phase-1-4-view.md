@@ -60,8 +60,10 @@ View는 콘솔 입출력만 담당하며, 비즈니스 로직을 포함하지 �
 | `test_show_sample_list_with_data` | 시료 데이터 → ID·이름 출력 확인 |
 | `test_show_message` | 전달한 문자열 그대로 출력 확인 |
 
+> 위 4개 테스트는 **출력 메서드 전용** 테스트이다.
 > 입력 메서드(`input_sample_data`, `get_user_choice`, `input_search_keyword`)는
-> `unittest.mock.patch('builtins.input')` 로 모킹하여 테스트
+> 표준입력에 의존하므로 단위 테스트 대상에서 제외하며,
+> phase-1-5의 수동 통합 시나리오에서 검증한다.
 
 ---
 

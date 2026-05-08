@@ -43,10 +43,11 @@ Controller는 비즈니스 로직만 담당하며, View를 직접 호출하지 �
 |---------|----------|
 | `test_add_sample_success` | 정상 시료 추가 후 반환값 확인 |
 | `test_add_sample_duplicate_id_raises` | 중복 ID 추가 시 ValueError |
-| `test_add_sample_invalid_yield_raises` | 잘못된 yield_rate → ValueError |
+| `test_add_sample_invalid_yield_over_one_raises` | yield_rate=1.1 (상한 초과) → ValueError |
+| `test_add_sample_invalid_yield_below_zero_raises` | yield_rate=-0.1 (하한 미만) → ValueError |
 | `test_get_all_samples_empty` | 초기 상태에서 빈 리스트 반환 |
-| `test_get_all_samples_multiple` | 복수 시료 추가 후 전체 조회 |
-| `test_get_all_samples_order` | 등록 순서대로 반환 |
+| `test_get_all_samples_multiple` | 복수 시료 추가 후 len 검증 |
+| `test_get_all_samples_order` | 등록 순서대로 반환 (id 순서 assert) |
 | `test_search_by_name_found` | 키워드 포함 시료 검색 성공 |
 | `test_search_by_name_not_found` | 없는 키워드 → 빈 리스트 반환 |
 | `test_search_by_name_case_insensitive` | 대소문자 무관 검색 |
@@ -59,6 +60,6 @@ Controller는 비즈니스 로직만 담당하며, View를 직접 호출하지 �
 - [ ] `add_sample()` 구현 (중복 ID 예외 포함)
 - [ ] `get_all_samples()` 구현 (순서 유지)
 - [ ] `search_sample_by_name()` 구현 (대소문자 무시)
-- [ ] `tests/test_sample_controller.py` 단위 테스트 9개 작성
-- [ ] `pytest` 실행 시 9개 전체 PASS
+- [ ] `tests/test_sample_controller.py` 단위 테스트 10개 작성
+- [ ] `pytest` 실행 시 10개 전체 PASS
 - [ ] Controller 내부에서 View import 없음 확인
