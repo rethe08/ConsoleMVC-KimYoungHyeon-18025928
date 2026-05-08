@@ -69,13 +69,13 @@ View는 콘솔 입출력만 담당하며, 비즈니스 로직을 포함하지 �
 
 ## 체크리스트
 
-- [ ] `view/console_view.py` ConsoleView 구현
-- [ ] `show_menu()` 구현
-- [ ] `show_sample_list()` 구현 (빈 목록 처리 포함)
-- [ ] `show_message()` 구현
-- [ ] `input_sample_data()` 구현
-- [ ] `get_user_choice()` 구현
-- [ ] `input_search_keyword()` 구현
-- [ ] `tests/test_console_view.py` 단위 테스트 4개 작성
-- [ ] `pytest` 실행 시 4개 전체 PASS
-- [ ] View 내부에서 Controller import 없음 확인
+- [x] `view/console_view.py` ConsoleView 구현
+- [x] `show_menu()` 구현
+- [x] `show_sample_list()` 구현 (빈 목록 처리 포함)
+- [x] `show_message()` 구현
+- [x] `input_sample_data()` 구현
+- [x] `get_user_choice()` 구현
+- [x] `input_search_keyword()` 구현
+- [x] `tests/test_console_view.py` 단위 테스트 4개 작성
+- [x] `pytest` 실행 시 4개 전체 PASS
+- [x] View 내부에서 Controller import 없음 확인

@@ -15,7 +15,7 @@
 | 1-1 | 프로젝트 초기 구조 설정 | phase-1-1-project-setup.md | 완료 |
 | 1-2 | Model 구현 | phase-1-2-model.md | 완료 |
 | 1-3 | Controller 구현 | phase-1-3-controller.md | 완료 |
-| 1-4 | View 구현 | phase-1-4-view.md | 미착수 |
+| 1-4 | View 구현 | phase-1-4-view.md | 완료 |
 | 1-5 | main.py 통합 | phase-1-5-main.md | 미착수 |
 
 ---
