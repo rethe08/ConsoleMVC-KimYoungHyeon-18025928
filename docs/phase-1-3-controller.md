@@ -56,10 +56,10 @@ Controller는 비즈니스 로직만 담당하며, View를 직접 호출하지 �
 
 ## 체크리스트
 
-- [ ] `controller/sample_controller.py` SampleController 구현
-- [ ] `add_sample()` 구현 (중복 ID 예외 포함)
-- [ ] `get_all_samples()` 구현 (순서 유지)
-- [ ] `search_sample_by_name()` 구현 (대소문자 무시)
-- [ ] `tests/test_sample_controller.py` 단위 테스트 10개 작성
-- [ ] `pytest` 실행 시 10개 전체 PASS
-- [ ] Controller 내부에서 View import 없음 확인
+- [x] `controller/sample_controller.py` SampleController 구현
+- [x] `add_sample()` 구현 (중복 ID 예외 포함)
+- [x] `get_all_samples()` 구현 (순서 유지)
+- [x] `search_sample_by_name()` 구현 (대소문자 무시)
+- [x] `tests/test_sample_controller.py` 단위 테스트 10개 작성
+- [x] `pytest` 실행 시 10개 전체 PASS
+- [x] Controller 내부에서 View import 없음 확인
