@@ -43,7 +43,7 @@ Model은 데이터 구조 정의와 유효성 검증만 담당한다.
 
 ## 체크리스트
 
-- [ ] `model/sample.py` Sample 클래스 구현
-- [ ] 유효성 검증 3종 구현 (yield_rate, avg_production_time, stock)
-- [ ] `tests/test_sample_model.py` 단위 테스트 7개 작성
-- [ ] `pytest` 실행 시 7개 전체 PASS
+- [x] `model/sample.py` Sample 클래스 구현
+- [x] 유효성 검증 3종 구현 (yield_rate, avg_production_time, stock)
+- [x] `tests/test_sample_model.py` 단위 테스트 7개 작성
+- [x] `pytest` 실행 시 7개 전체 PASS

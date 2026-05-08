@@ -46,10 +46,10 @@ venv/
 
 ## 체크리스트
 
-- [ ] model/ 폴더 및 `__init__.py` 생성
-- [ ] controller/ 폴더 및 `__init__.py` 생성
-- [ ] view/ 폴더 및 `__init__.py` 생성
-- [ ] tests/ 폴더 및 `__init__.py` 생성
-- [ ] `requirements.txt` 작성
-- [ ] `.gitignore` 작성
-- [ ] `pytest` 설치 및 실행 확인 (테스트 없음 상태에서 오류 없이 종료)
+- [x] model/ 폴더 및 `__init__.py` 생성
+- [x] controller/ 폴더 및 `__init__.py` 생성
+- [x] view/ 폴더 및 `__init__.py` 생성
+- [x] tests/ 폴더 및 `__init__.py` 생성
+- [x] `requirements.txt` 작성
+- [x] `.gitignore` 작성
+- [x] `pytest` 설치 및 실행 확인 (테스트 없음 상태에서 오류 없이 종료)
